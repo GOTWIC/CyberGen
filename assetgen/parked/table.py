@@ -8,9 +8,9 @@ filled spec values; the archetype's preset where left out) through the model's `
 | class | factor | models |
 |---|---|---|
 | luxury | $(0.2 + 1.6\\,w)(1.25 - d)$ | Halcyon Sable, Vanta-R; Orrin Aria (the Aurels: never placed) |
-| upscale | $(0.5 + w)(1.2 - 0.5\\,d)$ | Halcyon Ridge; Orrin Lumen, Pebble |
-| everyday | $1.5 - 0.8\\,w$ | Tanager Mino, Cab, Porter |
-| work | $0.7 + 0.6\\,d$ | Brakk Hauler, Bastion, Mule |
+| upscale | $(0.5 + w)(1.2 - 0.5\\,d)$ | Halcyon Ridge, Kite; Orrin Lumen, Pebble, Tide |
+| everyday | $1.5 - 0.8\\,w$ | Tanager Mino, Cab, Porter, Linnet |
+| work | $0.7 + 0.6\\,d$ | Brakk Hauler, Bastion, Mule, Burro |
 | hover | $(0.3 + w)(1.1 - 0.5\\,d)$ | Kestrel Dart, Meridian, Atlas |
 
 with $w$ the wealth and $d$ the danger, both 0 to 1. So Halcyon gathers where the
@@ -43,31 +43,33 @@ EXCLUDED = ("vex_wraith", "vex_halo", "vex_strix",
 CLASS = {
     "aurel_prelate": "luxury", "aurel_regent": "luxury", "aurel_zenith": "luxury",
     "halcyon_sable": "luxury", "vanta_r": "luxury", "orrin_aria": "luxury",
-    "halcyon_ridge": "upscale", "orrin_lumen": "upscale", "orrin_pebble": "upscale",
+    "halcyon_ridge": "upscale", "halcyon_kite": "upscale",
+    "orrin_lumen": "upscale", "orrin_pebble": "upscale", "orrin_tide": "upscale",
     "tanager_mino": "everyday", "tanager_cab": "everyday", "tanager_porter": "everyday",
-    "brakk_hauler": "work", "brakk_bastion": "work", "brakk_mule": "work",
+    "tanager_linnet": "everyday",
+    "brakk_hauler": "work", "brakk_bastion": "work", "brakk_mule": "work", "brakk_burro": "work",
     "kestrel_dart": "hover", "kestrel_meridian": "hover", "kestrel_atlas": "hover",
 }
 
 # relative weights per archetype (columns as `MODELS`)
 MODELS = ("aurel_prelate", "aurel_regent", "aurel_zenith",
-          "vanta_r", "halcyon_sable", "halcyon_ridge",
-          "orrin_lumen", "orrin_pebble", "orrin_aria",
-          "tanager_mino", "tanager_cab", "tanager_porter",
-          "brakk_hauler", "brakk_bastion", "brakk_mule",
+          "vanta_r", "halcyon_sable", "halcyon_ridge", "halcyon_kite",
+          "orrin_lumen", "orrin_pebble", "orrin_aria", "orrin_tide",
+          "tanager_mino", "tanager_cab", "tanager_porter", "tanager_linnet",
+          "brakk_hauler", "brakk_bastion", "brakk_mule", "brakk_burro",
           "kestrel_dart", "kestrel_meridian", "kestrel_atlas")
 _ROWS = {
-    #                        Aurel        Halcyon      Orrin     Tanager     Brakk      Kestrel
-    "corporate_core":        (5, 6, 3,     2, 5, 4,     9, 5, 2,  6, 10, 3,   1, 2, 1,   1, 1.5, 0),
-    "midtown_mixed":         (2, 2, 1,     1, 3, 4,     7, 6, 1,  12, 9, 6,   2, 1, 1,   .5, 1, .5),
-    "transit_hub":           (1, 2, 1,     1, 2, 2,     6, 5, 1,  10, 14, 7,  2, 1, 2,   .5, 1, .5),
-    "residential_heights":   (3, 2, 1,     1, 4, 6,     8, 7, 1,  11, 3, 3,   2, 1, 0,   .5, 1, 0),
-    "research_campus":       (2, 1, 1,     1, 3, 5,     10, 9, 2, 8, 3, 4,    2, 1, 1,   1, 1, .5),
-    "entertainment_market":  (1, 2, 1,     3, 3, 2,     3, 3, 2,  12, 10, 6,  2, 2, 1,   1, .5, 0),
-    "old_town":              (1, 1, 0,     .5, 1, 1,    2, 4, 0,  16, 6, 8,   4, 2, 2,   0, 0, 0),
-    "megablock_residential": (.5, .5, 0,   .5, 1, 1,    2, 4, 0,  16, 7, 7,   4, 3, 2,   0, .5, 0),
-    "industrial_port":       (0, 0, 0,     0, .5, 2,    1, 1, 0,  8, 2, 10,   12, 4, 12, 0, 0, 1.5),
-    "spaceport":             (1, 1, 2,     1, 1, 3,     3, 2, 1,  6, 6, 6,    6, 3, 5,   3, 3, 4),
+    #                        Aurel        Halcyon         Orrin          Tanager         Brakk          Kestrel
+    "corporate_core":        (5, 6, 3,     2, 5, 4, 2,     9, 5, 2, 5,    6, 10, 3, 6,    1, 2, 1, .5,   1, 1.5, 0),
+    "midtown_mixed":         (2, 2, 1,     1, 3, 4, 3,     7, 6, 1, 5,    12, 9, 6, 12,   2, 1, 1, 1,    .5, 1, .5),
+    "transit_hub":           (1, 2, 1,     1, 2, 2, 2,     6, 5, 1, 4,    10, 14, 7, 10,  2, 1, 2, 1,    .5, 1, .5),
+    "residential_heights":   (3, 2, 1,     1, 4, 6, 3,     8, 7, 1, 8,    11, 3, 3, 9,    2, 1, 0, 1,    .5, 1, 0),
+    "research_campus":       (2, 1, 1,     1, 3, 5, 2,     10, 9, 2, 7,   8, 3, 4, 7,     2, 1, 1, 1,    1, 1, .5),
+    "entertainment_market":  (1, 2, 1,     3, 3, 2, 4,     3, 3, 2, 2,    12, 10, 6, 10,  2, 2, 1, 1,    1, .5, 0),
+    "old_town":              (1, 1, 0,     .5, 1, 1, 1,    2, 4, 0, 1,    16, 6, 8, 12,   4, 2, 2, 3,    0, 0, 0),
+    "megablock_residential": (.5, .5, 0,   .5, 1, 1, 1,    2, 4, 0, 1,    16, 7, 7, 14,   4, 3, 2, 3,    0, .5, 0),
+    "industrial_port":       (0, 0, 0,     0, .5, 2, 0,    1, 1, 0, 1,    8, 2, 10, 4,    12, 4, 12, 6,  0, 0, 1.5),
+    "spaceport":             (1, 1, 2,     1, 1, 3, 1,     3, 2, 1, 2,    6, 6, 6, 4,     6, 3, 5, 4,    3, 3, 4),
 }
 BASE = {a: dict(zip(MODELS, row)) for a, row in _ROWS.items()}
 DEFAULT_ARCHETYPE = "midtown_mixed"
@@ -110,10 +112,11 @@ def weights(archetype: str | None, wealth: float, danger: float, cars,
 ROLE = {
     "aurel_prelate": "luxury", "aurel_regent": "luxury", "aurel_zenith": "luxury",
     "halcyon_sable": "luxury",
-    "vanta_r": "sport", "orrin_aria": "sport", "halcyon_ridge": "sport",
-    "orrin_lumen": "private", "orrin_pebble": "private", "tanager_mino": "private",
+    "vanta_r": "sport", "orrin_aria": "sport", "halcyon_ridge": "sport", "halcyon_kite": "sport",
+    "orrin_lumen": "private", "orrin_pebble": "private", "orrin_tide": "private",
+    "tanager_mino": "private", "tanager_linnet": "private",
     "tanager_cab": "fleet", "tanager_porter": "fleet",
-    "brakk_hauler": "work", "brakk_bastion": "work", "brakk_mule": "work",
+    "brakk_hauler": "work", "brakk_bastion": "work", "brakk_mule": "work", "brakk_burro": "work",
     "kestrel_dart": "sport", "kestrel_meridian": "private", "kestrel_atlas": "work",
 }
 

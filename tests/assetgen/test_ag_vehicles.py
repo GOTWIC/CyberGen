@@ -94,6 +94,12 @@ def test_table():
     assert "tanager_mino" not in T.weights("old_town", 0.3, 0.65, cars, {"tanager_mino": 0})
     # every model of the table is a class and a role; rows are as long as the models
     assert set(T.MODELS) == set(T.CLASS) == set(T.ROLE)
+    # the Kite, Tide, Linnet and Burro park: the Linnet where Tanager does, the Burro in the port
+    allm = T.weights("midtown_mixed", 0.6, 0.35, T.MODELS)
+    assert all(allm.get(c, 0) > 0 for c in
+               ("halcyon_kite", "orrin_tide", "tanager_linnet", "brakk_burro"))
+    allp = T.weights("industrial_port", 0.35, 0.55, T.MODELS)
+    assert allp["brakk_burro"] > allp.get("orrin_tide", 0)
     assert all(len(r) == len(T.MODELS) for r in T._ROWS.values())
     # paint: linear, deterministic, the variety turn draws again
     p, hx = T.paint("tanager_cab", "entertainment_market", "d01.prop.parked_vehicle.e1n1")

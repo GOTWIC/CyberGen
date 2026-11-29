@@ -2478,7 +2478,8 @@ waits for Swagnik's review.
   aurel_zenith) likewise since the play fixes (Swagnik, 2026-11-12: "they look terrible"):
   their scripts stay, their packs are no longer shared (out of `packs.json`), and nothing
   places or imports them (`assetgen/parked/table.EXCLUDED`, `citygen/unreal_vehicles.EXCLUDED`,
-  `vehicles/packs.py` and `survey.py`'s `EXCLUDED`). 15 cars are in the cities.
+  `vehicles/packs.py` and `survey.py`'s `EXCLUDED`). 19 cars are in the cities (the Kite, Linnet, Tide and Burro
+  since 2026-11-28).
 - **In the cities** (step H, 2026-11-11; `assetgen/parked/`, tests
   `tests/assetgen/test_ag_vehicles.py`): `assetgen vehicles BUILD` (also in `assetgen build`
   after the props, `--no-vehicles`) makes every M6 parked car AG8 draws a pack vehicle: a model
@@ -2552,8 +2553,8 @@ waits for Swagnik's review.
   target, and brings a cabin's texel weight (0.7) down to 0.4 where it starves the exterior.
   Rebuilt on Windows for the 15 cars in the cities and built for the first time for the Kite,
   Linnet, Tide and Burro, every check passing (proofs and reports in each car's folder),
-  released as `vehicle-packs-2026-11-27` (`packs.json`); the four new cars are not in the
-  parked table yet. LOD3's body is made from LOD2's (`LOD_FROM_PREV`; from LOD0 its panels
+  released as `vehicle-packs-2026-11-27` (`packs.json`); the four new cars joined the parked
+  table on 2026-11-28 (19 cars in the cities). LOD3's body is made from LOD2's (`LOD_FROM_PREV`; from LOD0 its panels
   tore at the nose and arches), and a kept piece under baked detail is a bake source (the
   Linnet's bumper took the nose's paint): the Lumen, Linnet, Cab, Porter, Meridian, Kite,
   Burro and Tide rebuilt with both. The Pebble keeps its LOD3 from LOD0 (from LOD2 it

@@ -135,11 +135,11 @@ LOOK_SHARE_MAX = 0.12
 # AG18's roster by what a vehicle is (the kinds lifegen drives); the kinds it lacks are
 # designed on the Mac the same way, one Blender script each, and join it as packs
 FLEET_KINDS = {
-    "car": ("halcyon_sable", "halcyon_ridge", "vanta_r", "orrin_lumen", "orrin_pebble",
-            "orrin_aria", "tanager_mino"),
+    "car": ("halcyon_sable", "halcyon_ridge", "halcyon_kite", "vanta_r", "orrin_lumen",
+            "orrin_pebble", "orrin_aria", "orrin_tide", "tanager_mino", "tanager_linnet"),
     "taxi": ("tanager_cab",),
     "van": ("tanager_porter", "brakk_mule"),
-    "pickup": ("brakk_hauler", "brakk_bastion"),
+    "pickup": ("brakk_hauler", "brakk_bastion", "brakk_burro"),
     "hover": ("kestrel_dart", "kestrel_meridian", "kestrel_atlas"),
 }
 MISSING_KINDS = ("bus", "truck", "motorbike", "bike", "flying_car", "drone", "boat")

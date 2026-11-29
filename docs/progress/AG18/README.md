@@ -65,6 +65,8 @@ over budget), released as `vehicle-packs-2026-11-27`; the Aurels' proofs are fro
 2026-11-12. The far LOD's torn and folded fronts are fixed by making LOD3 from LOD2 (the
 Lumen, Linnet, Cab, Porter, Meridian, Kite, Burro and Tide rebuilt; the Pebble keeps its
 LOD3 from LOD0, which came out cleaner), and the Linnet's front bumper keeps its own color.
+Since 2026-11-28 the four new cars park in the cities too (19 models in Delta's 3,558 parked
+cars).
 
 **In the cities** (step H): `assetgen vehicles BUILD` (also part of `assetgen build`) parks
 the packs in a generated city in place of AG8's parked car variants: a model by its

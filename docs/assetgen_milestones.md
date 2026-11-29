@@ -3443,8 +3443,8 @@ Results: [`docs/progress/AG18/delta_at3/`](progress/AG18/delta_at3/README.md).
   first packs of the Halcyon Kite, Tanager Linnet, Orrin Tide and Brakk Burro, every check
   passing; LOD0 105,255 (Dart) to 195,138 (Bastion) triangles, LOD1 52,638 to 69,995, 25 to
   220 minutes a car. Proofs and reports in each car's folder. Released as
-  `vehicle-packs-2026-11-27` (19 packs, 546 MB, `packs.json`); the four new cars wait for the
-  parked table.
+  `vehicle-packs-2026-11-27` (19 packs, 546 MB, `packs.json`); the four new cars joined the
+  parked table on 2026-11-28 (below).
 - **Seen in the proofs**: LOD3 fronts torn or folded (Lumen's hood folded, with a dark
   hood patch at LOD1; the Cab's nose and a bright patch on its door window; the Porter's
   A-pillar; the Meridian's hood; the Kite's pale windshield; the Linnet's door; the Burro's
@@ -3459,6 +3459,16 @@ Results: [`docs/progress/AG18/delta_at3/`](progress/AG18/delta_at3/README.md).
   233 minutes a car), each LOD3 whole at the front, faceted. The Pebble's rebuild was not
   published: from LOD2 its LOD3 carried LOD2's tear along the rear window and folded at the
   front quarter, so its released LOD3, from LOD0, stays.
+- **Parked** (2026-11-28, `assetgen/parked/table.py`): the four new cars join the district
+  table, each in its brand's group: the Kite upscale and sport (most in the entertainment
+  market and midtown), the Tide upscale and private (the residential heights, the research
+  campus, the corporate core), the Linnet everyday and private (Tanager's common car: the old
+  town, the megablocks, midtown), the Burro work (the port, the old town, the megablocks,
+  the spaceport). lifegen's `FLEET_KINDS` lists them (the Burro a pickup). Delta's 3,568
+  parked cars on the live build: 3,558 placed as 19 models (15 before), the Linnet 387, the
+  Tide 293, the Kite 137, the Burro 38; every vehicle check passes, one curb neighbor of one
+  model in 3,001 as before. In Unreal, at Delta's next import: 652 million triangles at LOD0
+  (507 before: the new packs carry their cabins), 19.5 million at LOD3 (19.9).
 
 ## Order
 
