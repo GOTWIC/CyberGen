@@ -66,32 +66,32 @@
   },
   "brakk_hauler": {
    "asset": "brakk_hauler.zip",
-   "sha256": "8eb5464ae7af36f04c32f36b5c5eb6a5d02cbf52d0bcca6a69dda0028fb9fafa",
-   "bytes": 34160090,
+   "sha256": "ef30296b0f2ebbf7889837c974c80ce1d60d7e91c2ac0ba368cf9b735f3b2227",
+   "bytes": 35363386,
    "files": {
-    "body_base_color.png": "b173dbcf38c7bd01cba3da72d1f071adcd82cc46bc2b3290a55b089a766e7cda",
-    "body_emissive.png": "044c0ba8c7c3a9ab01a900f0a9874bb2ec24154529275efe4fb755cbede4e4bf",
-    "body_mask.png": "b86a463f9f3cdcc17d680024ae5a4ae9068cb8c3fb27dca2dbc68292e4bb4001",
-    "body_normal.png": "98cec402682298477eb048102e96fb3d299c48571de11194f0517bfefca72cd4",
-    "body_orm.png": "c8bd971188dcd77ab307e74d923238e48e74ddf4027787ff8eca41490a984f97",
-    "collision.glb": "ffb654e2deceaf477e4aa480fbb76e4bdca7b19fc4436a5e0e995462ca6d19e5",
-    "game_report.json": "9ef7c84488a4a7901d71fdebd40719f77dbcbc5e5161e4a9abbfd09ded3e7914",
-    "lod0.glb": "21ca181a676ae4d24a4fed8d1f0e0da9ebaaa9ff103d6f0aed2aa5699b7d0534",
-    "lod1.glb": "1bcd0f2cdbe247e471147680afb105d87fd917be7e6831322d6182a5ea162d3d",
-    "lod2.glb": "bfd327ce82ae4662ea4f6a3fc94fed1f376aeb2e3129c803410ca6a5436749b7",
-    "lod3.glb": "c5e36ab52e197399a8c1af02dd7a812f0dfda9e3eae5f6b09b083245fa458044",
-    "pack.json": "b4c0d5a59617eb35291072258440ec51d6b090219682ddc18aa4e6219887408c",
-    "wheels_base_color.png": "436bd9977635c2cbbef01a1284efeaafd3027d868dcf29c53530b27bf9ec3451",
-    "wheels_emissive.png": "1800bba82dbe513faaa3067f8a33351f7baf65fd384bec718102c20a2e3fb165",
-    "wheels_mask.png": "d7b73c847492a5b407c424aaabe0d7ed9ed2aa620279e66a8173ca02dc469747",
-    "wheels_normal.png": "45c92edf2412e65ebeb7b490bfcee8823c2e1a6aa5530e2d29d677596fc0d394",
-    "wheels_orm.png": "06a2a081ee55cf921cd016068bb7ad8dc5529ac62e772ecba27e220e37a258a8"
+    "body_base_color.png": "ca6397ac33c9a3d86c7e65881838ed65fddac86947ca3b9b4282811add042834",
+    "body_emissive.png": "23b07eecc3ac50a80659d4a95356d162e0f9d75990a93e27f28647cf4fd3a236",
+    "body_mask.png": "9bec6f7210314c9a9bebcf7733df4f3ed34d15d4d3e64983eabea67ec801656d",
+    "body_normal.png": "33f233b5230d2b22e4fcfcbc09ad63a8933e6954c736f04be0299271c3ac50f4",
+    "body_orm.png": "ce3d4f36f83caaf1d4ac31b609fd792ff5303c12c97d6951d24aa40636751c27",
+    "collision.glb": "1aa20cf014b49e352b48c3fa0e5c03b331955cfd02115acd0727870ad53a1bc7",
+    "game_report.json": "70bda78fc3df2f0ece84ae1fb56a55301525aa46696573cd6533304fc99bba73",
+    "lod0.glb": "ed521222d9dd072bafa41c93c1b9e15685dae3d438666119f835a92fa23ae0ef",
+    "lod1.glb": "099ea958dca0bee92e43940fff29f39ea7555af8cc39582d098bff988450111d",
+    "lod2.glb": "314c8461c55a8fb4ceb32e61dcf4ba55bbee402819171c23ff28d59ab5fce2d0",
+    "lod3.glb": "d959cdb9dcde72b4e3e8a1b55c3e31fac3e1f329cf07192c356cb8923e9e29db",
+    "pack.json": "d53de578f1235e1920b6f6530cfa0b9ec5bd1a5ee5bb707f708a02a1a6b36713",
+    "wheels_base_color.png": "e1f070b4787d8b5cd8bae7aeed87f7476f012bf671ac3d6f82bbb6764d3f6d5f",
+    "wheels_emissive.png": "beb99a564868308e0b171926b2edeb3f30f51830ce966c823680e4f6c28efa9b",
+    "wheels_mask.png": "187ac20b1624597edd2f2d3115783c7aefcb54317515d9e486186ac0743872aa",
+    "wheels_normal.png": "baf724df32019da2a49d0809b9d9336b12793d9d9659ba77369e96d0dfe37020",
+    "wheels_orm.png": "1e72358dbf497c6c28235ad88cccaab5c30fee413f0596598ff1b69319e65aaa"
    },
    "source": {
     "script": "vehicles/cars/brakk_hauler.py",
     "script_sha256": "96d5824033ed3b3b159d0b614aaa89e8d483851e05214fecf5a1dda1d2c2764a",
     "carkit_sha256": "4a1b9a9a1c4472c37227e0b9171ff94263a6d3d320dd4d13ad55783936af1832",
-    "game_sha256": "3ee1b2a9b7f2c84b7f99278b6775e58d034afed59682c2b121ee8a64858f974e"
+    "game_sha256": "3674b0313c45cd3ea9b055cce1ad09a51a159b93c7b2d7cf5051c88bd833977a"
    }
   },
   "brakk_mule": {
@@ -216,27 +216,27 @@
   },
   "kestrel_atlas": {
    "asset": "kestrel_atlas.zip",
-   "sha256": "39ef166a914048c83fee85c4d7b64ab902212e6cae935e8db427f5a3600c536d",
-   "bytes": 27973966,
+   "sha256": "e00bac0365617cb3757539597218b3d1fab4de36d09632b052691fbe32345151",
+   "bytes": 28241798,
    "files": {
-    "body_base_color.png": "a552a60af8d072f6bae1828a372163689771a772249286ea97de9c126862d2a8",
-    "body_emissive.png": "b0ff0276f25a11998eeb0134c1651b095b603649514f9385d87086c13750298d",
-    "body_mask.png": "21b292fbccded2332d8fd256d2250315cecc60e95313abd9fc81818f68dc14df",
-    "body_normal.png": "37bb638e01c79fd735b5910084cec4da03164404f4fa5eaa10abbcc19c60b0aa",
-    "body_orm.png": "3b20c41f6603663c8276a786d4dfc9b961ea0de33d587827b8438bbed79b0abc",
-    "collision.glb": "ea4336b06e186f5ce048d60dda2b07fcbd69acf8a3163880d693e26822392527",
-    "game_report.json": "e0284837cd4630facdf09c7c777bd225595ab3544ddf8ef71b9822413e4b269f",
-    "lod0.glb": "8d8715bf79bcd8cf4a24ae1372159d07373337c2e23d8e93173d8fabb3d20754",
-    "lod1.glb": "0366c2fad2ce46cb02865b0a4ba26cd5ddba2743b7d154bf4bd9e1eecec6c449",
-    "lod2.glb": "42458d82cbc43ea0ea12588106aff6486009b88d9b3ef52cdbab3beda2c605a9",
-    "lod3.glb": "46fa8077d2dbee81f44866bdc8e52fd7d0afa72cfe2da990e464c7a5a5357fba",
-    "pack.json": "3d1f4b04753bdbf2320783beb789efd28397d27e1b7d785fe7eb79a7d2bf1202"
+    "body_base_color.png": "80210fd97728e4f9022009884a5855e99b73064aad7ebfd5c44a733a931250d5",
+    "body_emissive.png": "150790fc39ad0aa3ad74a9301e4864e85a3d6ab49a846cc3a236795c9debade3",
+    "body_mask.png": "8b0e1ea69bdf34503113ccddc7694b00be45262895b0669e1a4605b561d1e64f",
+    "body_normal.png": "1b89dd8a0609b22ca70f8c73b51c1b9c1cf8949dc1fbf19baaf8b6297f5b6b18",
+    "body_orm.png": "f9cba8707f8c0efb8fee66ef300fa317c8e5d6f0ac7d4d496c037d029986ed80",
+    "collision.glb": "3549ed3985932affbb09c6b89c116274cada49614fc5a902f33c152ee9723956",
+    "game_report.json": "aecdcd5ad172229e9d96a67e873a93c0e521e95c38ccc3fde3bb18e9533453e9",
+    "lod0.glb": "0923b82844fe9c324447f94d6458eac6924a8894993a55f0ace6c21b16991157",
+    "lod1.glb": "d0efe3bc5ddef3ba347c0932c766cd8fd8addeee2eaca1a0581703dd34a28367",
+    "lod2.glb": "9b064c6a3f812f6055cc10c224f0f14a688832c4abc1d49abd20f0fc0bd87854",
+    "lod3.glb": "5fc2a50827eedbaafd1dfdaef589a2855be7bf255d28c5f07c30bb7102c8c31f",
+    "pack.json": "991caa1ff2ac431cd7472ffe633a2ca301680f8fe97e415e8a1615eef09a2433"
    },
    "source": {
     "script": "vehicles/cars/kestrel_atlas.py",
     "script_sha256": "dad484af27c49ad48eaf06d77b61988a487671fb01ef8261a96128a37408b95c",
     "carkit_sha256": "4a1b9a9a1c4472c37227e0b9171ff94263a6d3d320dd4d13ad55783936af1832",
-    "game_sha256": "0ad8b492606e0f635834e714c0236f556a0ec776a6db7c3a071987b42777c7d3"
+    "game_sha256": "3674b0313c45cd3ea9b055cce1ad09a51a159b93c7b2d7cf5051c88bd833977a"
    }
   },
   "kestrel_dart": {

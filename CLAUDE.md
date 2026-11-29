@@ -2558,7 +2558,12 @@ waits for Swagnik's review.
   tore at the nose and arches), and a kept piece under baked detail is a bake source (the
   Linnet's bumper took the nose's paint): the Lumen, Linnet, Cab, Porter, Meridian, Kite,
   Burro and Tide rebuilt with both. The Pebble keeps its LOD3 from LOD0 (from LOD2 it
-  carried LOD2's tear and folded its front).
+  carried LOD2's tear and folded its front). Delta's vehicle check in Unreal found two more
+  (2026-11-29): a collision hull takes the surface's own cut at its slab's end planes and
+  beltline (`collision`; the Atlas's side traces fell through a crack between two hulls),
+  and faces without area are deleted before export, not collapsed (`drop_degenerate`;
+  collapsing merged corners across UV seams, and Unreal dropped the Hauler glass's 64 of
+  1,004 such faces); the Atlas and Hauler rebuilt and released again.
 - The other phases (improvements, AG8's parked vehicles and
   stage 4's fleet drawing on them) are listed in the scope with their plan.
 

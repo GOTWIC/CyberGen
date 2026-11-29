@@ -66,7 +66,8 @@ over budget), released as `vehicle-packs-2026-11-27`; the Aurels' proofs are fro
 Lumen, Linnet, Cab, Porter, Meridian, Kite, Burro and Tide rebuilt; the Pebble keeps its
 LOD3 from LOD0, which came out cleaner), and the Linnet's front bumper keeps its own color.
 Since 2026-11-28 the four new cars park in the cities too (19 models in Delta's 3,558 parked
-cars).
+cars). The Atlas's collision hulls now meet all round and the Hauler's glass keeps no
+faces without area, which Unreal dropped (2026-11-29, both packs rebuilt).
 
 **In the cities** (step H): `assetgen vehicles BUILD` (also part of `assetgen build`) parks
 the packs in a generated city in place of AG8's parked car variants: a model by its

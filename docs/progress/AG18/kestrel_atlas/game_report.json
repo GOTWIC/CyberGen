@@ -5,14 +5,14 @@
  "triangles": {
   "original": 211717,
   "lods": [
-   147607,
-   69965,
-   20273,
-   8188
+   147253,
+   69775,
+   20132,
+   8142
   ],
   "lod0_parts": {
-   "body": 146747,
-   "glass": 860
+   "body": 146457,
+   "glass": 796
   }
  },
  "objects": {
@@ -44,18 +44,18 @@
  "textures": {
   "body": 4096
  },
- "pack_bytes": 44529387,
- "seconds": 5431.1,
+ "pack_bytes": 44724663,
+ "seconds": 2683.5,
  "stage_seconds": {
-  "build": 2.2,
-  "render_original": 84.6,
-  "parts": 132.9,
+  "build": 2.3,
+  "render_original": 82.0,
+  "parts": 129.7,
   "nodes": 0.0,
-  "uv": 1095.5,
-  "bake": 2171.3,
-  "lods_export": 449.7,
-  "textures": 21.42702031135559,
-  "proof": 1471.100353717804
+  "uv": 935.4,
+  "bake": 1184.7,
+  "lods_export": 69.3,
+  "textures": 14.69075345993042,
+  "proof": 264.36292695999146
  },
  "baked_down": {
   "relief": {
@@ -118,12 +118,12 @@
   }
  },
  "lights": 113,
- "collision_hulls": 11,
+ "collision_hulls": 10,
  "source": {
   "script": "vehicles/cars/kestrel_atlas.py",
   "script_sha256": "dad484af27c49ad48eaf06d77b61988a487671fb01ef8261a96128a37408b95c",
   "carkit_sha256": "4a1b9a9a1c4472c37227e0b9171ff94263a6d3d320dd4d13ad55783936af1832",
-  "game_sha256": "0ad8b492606e0f635834e714c0236f556a0ec776a6db7c3a071987b42777c7d3",
+  "game_sha256": "3674b0313c45cd3ea9b055cce1ad09a51a159b93c7b2d7cf5051c88bd833977a",
   "original_triangles": 211717,
   "original_objects": 256
  },
@@ -144,11 +144,11 @@
    "detail": [
     {
      "lod": 0,
-     "triangles": 147607,
+     "triangles": 147253,
      "budget": 200000,
      "ok": true,
      "exterior": {
-      "triangles": 108115,
+      "triangles": 107761,
       "budget": 150000,
       "ok": true
      },
@@ -160,11 +160,11 @@
     },
     {
      "lod": 1,
-     "triangles": 69965,
+     "triangles": 69775,
      "budget": 70000,
      "ok": true,
      "exterior": {
-      "triangles": 59967,
+      "triangles": 59777,
       "budget": 60000,
       "ok": true
      },
@@ -176,11 +176,11 @@
     },
     {
      "lod": 2,
-     "triangles": 20273,
+     "triangles": 20132,
      "budget": 20000,
      "ok": true,
      "exterior": {
-      "triangles": 18870,
+      "triangles": 18729,
       "budget": 20000
      },
      "cabin": {
@@ -190,15 +190,15 @@
     },
     {
      "lod": 3,
-     "triangles": 8188,
+     "triangles": 8142,
      "budget": 8000,
      "ok": true,
      "exterior": {
-      "triangles": 7511,
+      "triangles": 7786,
       "budget": 8000
      },
      "cabin": {
-      "triangles": 677,
+      "triangles": 356,
       "budget": 0
      }
     }
@@ -270,9 +270,9 @@
     {
      "lod": 3,
      "deviation_m": [
-      0.0007,
       0.0,
-      0.0003
+      0.0,
+      0.0052
      ],
      "tolerance_m": [
       0.0886,
@@ -314,10 +314,10 @@
      "ok": true
     },
     {
-     "normal_p95_deg": 22.51,
-     "bent_share": 0.0408,
-     "texture_share": 0.0157,
-     "miss_share": 0.011,
+     "normal_p95_deg": 27.14,
+     "bent_share": 0.0558,
+     "texture_share": 0.0206,
+     "miss_share": 0.0163,
      "lod": 3,
      "limits": {
       "p95": 40.0,
@@ -332,19 +332,18 @@
    "check": "collision",
    "ok": true,
    "detail": {
-    "hulls": 11,
+    "hulls": 10,
     "vertices": [
-     314,
-     376,
-     208,
-     272,
-     168,
-     270,
-     304,
-     340,
-     195,
+     313,
      220,
-     142
+     176,
+     86,
+     164,
+     206,
+     272,
+     189,
+     271,
+     143
     ]
    }
   }

@@ -379,7 +379,10 @@ texture) and the share with no LOD0 within reach (`miss_share`, reported only).
 
 4 to 12 convex hulls of body and glass (wheels are the engine's raycasts): slabs along x,
 each split at its beltline where what stands above is narrower; each hull at most 128
-corners (the farthest points along 128 directions). `collision.glb`, nodes
+corners (the farthest points along 128 directions). A hull takes the surface's own cut by
+its slab's end planes and its beltline (where the edges cross them) besides the vertices
+within, so neighboring hulls meet all round (with the vertices alone a long face crossing a
+slab's end pinched two hulls apart, the Kestrel Atlas's crack at its waist). `collision.glb`, nodes
 `UCX_body_<nn>` (Unreal's convention), listed under `collision.hulls`.
 
 ## pack.json
@@ -453,7 +456,11 @@ What the first import into Unreal Engine 5.8 showed (2026-11-11; the exporter's 
   default (Unreal's checker): the two Aurels with covers had one each. Fixed: a hull wears its
   part's material slot (`stand_ins`); `aurel_prelate` and `aurel_regent` remade with
   `--lods-only`.
-- **Triangles.** Unreal's build drops a few degenerate triangles (at most 0.3% of a part).
+- **Triangles.** Unreal's build drops degenerate triangles, so `export_lods` leaves out
+  every face without area first (`drop_degenerate`: a face with an edge under 1 micrometer
+  cut into triangles, those with no area deleted, their neighbors untouched; collapsing the
+  edges merged corners across UV seams). The Brakk Hauler's glass had 64 of its 1,004, 6% of
+  the part, past the vehicle check's 2%.
 - **Emission.** The emissive texture times `emissive_strength` is Blender's strength; the
   engine scales a strength of 15 to its own day and night levels.
 

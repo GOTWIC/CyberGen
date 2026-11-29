@@ -2264,15 +2264,55 @@ def support_hull(pts, n_dirs=128):
     return me
 
 
+def _edges_world(obs):
+    """Every edge of the objects as two arrays of world-space end points (n x 3)."""
+    import numpy as np
+    A, B = [], []
+    for ob in obs:
+        me = ob.data
+        co = np.empty(len(me.vertices) * 3)
+        me.vertices.foreach_get("co", co)
+        co = co.reshape(-1, 3)
+        M = np.array(ob.matrix_world)
+        co = co @ M[:3, :3].T + M[:3, 3]
+        ev = np.empty(len(me.edges) * 2, dtype=np.int64)
+        me.edges.foreach_get("vertices", ev)
+        ev = ev.reshape(-1, 2)
+        A.append(co[ev[:, 0]])
+        B.append(co[ev[:, 1]])
+    if not A:
+        return None, None
+    return np.concatenate(A), np.concatenate(B)
+
+
+def _plane_cuts(A, B, axis, v, lo=None, hi=None):
+    """Where the edges (A, B) cross the plane `axis` = v, as Vectors; with lo and hi, only
+    those whose x lies within them."""
+    import numpy as np
+    da, db = A[:, axis] - v, B[:, axis] - v
+    m = (da * db) < 0.0
+    if not m.any():
+        return []
+    t = (da[m] / (da[m] - db[m]))[:, None]
+    P = A[m] + t * (B[m] - A[m])
+    if lo is not None:
+        P = P[(P[:, 0] >= lo) & (P[:, 0] <= hi)]
+    return [V3(p) for p in P]
+
+
 def collision(obs):
     """Convex hulls along the car: slabs along x, each split at its beltline (the highest
-    height where it is still most of its widest) when what stands above is narrower."""
+    height where it is still most of its widest) when what stands above is narrower. Each
+    piece takes the surface's own cut by its bounding planes (where the edges cross them),
+    not only the vertices inside: a long face crossing a slab's end left the hulls of two
+    slabs pinched there, a crack between them (the Kestrel Atlas's, at its waist)."""
     pts = []
     for ob in obs:
         M = ob.matrix_world
         pts += [M @ v.co for v in ob.data.vertices]
     if not pts:
         return []
+    EA, EB = _edges_world(obs)
     x0, x1 = min(p.x for p in pts), max(p.x for p in pts)
     L = x1 - x0
     ns = max(3, min(6, int(round(L / 0.95))))
@@ -2283,6 +2323,9 @@ def collision(obs):
         sl = [p for p in pts if a - pad <= p.x <= b + pad]
         if len(sl) < 8:
             continue
+        ends = [] if EA is None else \
+            _plane_cuts(EA, EB, 0, a - pad) + _plane_cuts(EA, EB, 0, b + pad)
+        sl = sl + ends
         z0, z1 = min(p.z for p in sl), max(p.z for p in sl)
         nb = 24
         wid = [0.0] * nb
@@ -2296,7 +2339,14 @@ def collision(obs):
         above = [p for p in sl if p.z > zb + 0.05]
         split = (z1 - zb) > 0.12 and len(above) > 8 and \
             max(abs(p.y) for p in above) < 0.9 * wmax
-        groups = [[p for p in sl if p.z <= zb + 0.03], upper] if split else [sl]
+        if split and EA is not None:
+            # (the beltline's cut too, so the lower and upper hulls overlap all round)
+            lower = [p for p in sl if p.z <= zb + 0.03] + \
+                _plane_cuts(EA, EB, 2, zb + 0.03, a - pad, b + pad)
+            upper = upper + _plane_cuts(EA, EB, 2, zb - 0.03, a - pad, b + pad)
+            groups = [lower, upper]
+        else:
+            groups = [[p for p in sl if p.z <= zb + 0.03], upper] if split else [sl]
         for g in groups:
             me = support_hull(g)
             if me is not None:
@@ -2380,6 +2430,35 @@ def single_slot(ob, matname):
 def strip_attrs(me):
     for nm in [a.name for a in me.attributes if a.name.startswith("cg_")]:
         me.attributes.remove(me.attributes[nm])
+
+
+DEGENERATE_M = 1e-6     # a face with an edge this short, or no area, is left out of export
+DEGENERATE_AREA_M2 = 1e-12
+
+
+def drop_degenerate(me):
+    """Deletes the triangles without area (two corners at one point, as a mirror or a rim
+    leaves them; a longer face with such an edge is cut into triangles first), so the LOD
+    files hold no triangle Unreal's build would drop: the Brakk Hauler's glass lost 64 of
+    its 1,004 there, and its count no longer matched the pack's. Only those faces go, their
+    neighbors keep their own corners and UVs (collapsing the short edges instead merged
+    corners across UV seams and stretched slivers over the atlas). Returns the faces gone."""
+    bm = bmesh.new()
+    bm.from_mesh(me)
+    short = [f for f in bm.faces if len(f.verts) > 3
+             and any(e.calc_length() < DEGENERATE_M for e in f.edges)]
+    if short:
+        bmesh.ops.triangulate(bm, faces=short)
+    gone = [f for f in bm.faces if f.calc_area() < DEGENERATE_AREA_M2
+            or any(e.calc_length() < DEGENERATE_M for e in f.edges)]
+    if not gone:
+        bm.free()
+        return 0
+    bmesh.ops.delete(bm, geom=gone, context='FACES_ONLY')
+    bm.to_mesh(me)
+    bm.free()
+    me.update()
+    return len(gone)
 
 
 def export_glb(path, objs, names):
@@ -3911,6 +3990,10 @@ def export_lods(out, lods, names, budgets, cabin=CABIN_LODS):
     rows = []
     for L in lods:
         k = L["lod"]
+        for o in L["objs"]:
+            gone = drop_degenerate(o.data)
+            if gone:
+                log("  LOD%d %s: %d faces without area left out" % (k, o.name, gone))
         has_cab = any("cg_cabin" in o.data.attributes for o in L["objs"])
         cab = sum(cabin_tris(o.data) for o in L["objs"])
         for o in L["objs"]:

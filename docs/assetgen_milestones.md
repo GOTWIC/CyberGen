@@ -3469,6 +3469,16 @@ Results: [`docs/progress/AG18/delta_at3/`](progress/AG18/delta_at3/README.md).
   Tide 293, the Kite 137, the Burro 38; every vehicle check passes, one curb neighbor of one
   model in 3,001 as before. In Unreal, at Delta's next import: 652 million triangles at LOD0
   (507 before: the new packs carry their cabins), 19.5 million at LOD3 (19.9).
+- **Hulls and faces without area** (2026-11-29, `vehicles/game.py`): Delta's vehicle check
+  failed the Kestrel Atlas (side traces at mid height fell through at x 0.05 m, a crack
+  between two slab hulls) and the Brakk Hauler (Unreal dropped 64 of its glass's 1,004
+  triangles, 6.4% against the check's 2%). Each hull now takes the surface's own cut by its
+  slab's end planes, and a split slab's lower and upper hull each take the cut at the
+  beltline, so the hulls meet all round; `drop_degenerate` deletes the faces without area
+  (or with an edge under 1 micrometer) before export. A first try collapsed their short
+  edges instead, which merged corners across UV seams and stretched slivers over the atlas
+  (the Atlas's UV overlap 0.0228, over the 0.005 limit); deleting moves no other face's UVs.
+  Both packs rebuilt, every check passing, and released again in `vehicle-packs-2026-11-27`.
 
 ## Order
 
