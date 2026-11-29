@@ -531,21 +531,21 @@
   },
   "vanta_r": {
    "asset": "vanta_r.zip",
-   "sha256": "b556386a35f476a86feadae894f417191b82485e3c1bb41355f3e6e66d463a01",
-   "bytes": 25989120,
+   "sha256": "9785a22a9fa642d1bd8636bb7ce74e92cfe7d372ed30943c005e49a847ac5c1e",
+   "bytes": 26182696,
    "files": {
-    "body_base_color.png": "97049e809b26ce662d6c958437847bed7894f83f9a89e32432a8ae579d49e760",
-    "body_emissive.png": "acd917cb6657b978c6fe9f6cc04de81fae1a4a7b0213e9b1f3aa5090fec726ee",
-    "body_mask.png": "e346f7097df98fd57607f574f07f9d58305e9024946229b86430dd5ce72fd48a",
-    "body_normal.png": "ff9924e1a0d92136bef810938916cfdf5ad23fc66a784b86b285c2fc00902acc",
-    "body_orm.png": "b1de5a326a0773ca167742b314a94df0b5c10df1bfa8d7e369dd8699ca65ae06",
-    "collision.glb": "5835183613fdf24f5186eb997f225b40f65c06c327bb49ea702218c069d80f16",
-    "game_report.json": "5fe652a288235cf62b9a0e87eae54d43affb6d16958d94855685294f21dfe815",
-    "lod0.glb": "0b1a908c45b5c15a57489a2ae256fd1e5a2ca8300e889ff697b3ea930e78241c",
-    "lod1.glb": "cb59de94cb97f88455cb07c6e491a5847d1b46753c235c8d78e2e6b04ef13453",
-    "lod2.glb": "ea644490f73b3a1f86e0f1b96be8bb8d09bb852f28a03c2ef9fc0654c0fbfa82",
-    "lod3.glb": "58608f1f7e2a973d2478b45b9d995148ed266c15579f6da9c7c978376ff11588",
-    "pack.json": "a4ce2135fce8deb7251a4b0cb572935787c57febac0e2491771bff68ce01bd82",
+    "body_base_color.png": "2c4f94a34e29bfdafe1182d8746830ff1ad0554672c9a0942b28e7a95532e28f",
+    "body_emissive.png": "357ab4a327ee77bd68151b7ccdd96c7ed2dcfcec9112d4f8b3c1550a8b02b944",
+    "body_mask.png": "8f0ad74799df093a5f5dc8caae1dd89e7c3be17cde5d6bdd176bef55e8dd6d1e",
+    "body_normal.png": "2552af66e4b2a333ab00e656f5de48260f6ee558283f9efecb0cdb9ae0d3c493",
+    "body_orm.png": "3b07b75b2e165ffc50acb6f999ac625fc29f2ac71100fc8d516804c1271e7d38",
+    "collision.glb": "832181ffb6cfbd5c1559eccba6e9f99cd4749160d844ba0469b7d4adf1473a95",
+    "game_report.json": "86d72396cd81a212aed08049953465a2c8a2c5e16f3929b650280a5e1e3abb83",
+    "lod0.glb": "a8dcc0d77d2f0e9835626b2c97b00672a4977a9c85a93d116b206ed8d938dc53",
+    "lod1.glb": "cc2e754ecfd9b3d7171d70699958ba9109baadd58232ce33b9cbe77fffb67768",
+    "lod2.glb": "ffdf9b6d1fb992a2576298c179d0a36897f2dd3729d83244e196b37b8f0f57e9",
+    "lod3.glb": "0a32c164e88c07e3f077c453b3fc58becf670956c1c2f5e26243e366232305f8",
+    "pack.json": "f99df26b52ba4325198a02e6a1eb299bb80ca8509b44dd8528bd7cd6adb1a695",
     "wheels_base_color.png": "e874745a297d7c44ce14b4f34f0ebc7e304f87a8afe6c8f4b6b26827624fb3df",
     "wheels_emissive.png": "b0b56c517f83509bff0ac8ef2a263911fda521d90e82f00b97e8ad02e8dbe914",
     "wheels_mask.png": "52d800bca336c14d1213cccb811fd877ad73b6b5377060a96da8760ca7d22d75",
@@ -556,7 +556,7 @@
     "script": "vehicles/cars/vanta_r.py",
     "script_sha256": "ef4ba32a16e976d900be403379512f7246e446c77fa50915bc09b0bdca5c5725",
     "carkit_sha256": "4a1b9a9a1c4472c37227e0b9171ff94263a6d3d320dd4d13ad55783936af1832",
-    "game_sha256": "8640355211eff1ad8e8800b9a8116a3a72550090cdf34c828e5604422b183fc4"
+    "game_sha256": "3674b0313c45cd3ea9b055cce1ad09a51a159b93c7b2d7cf5051c88bd833977a"
    }
   }
  }

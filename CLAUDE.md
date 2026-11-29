@@ -2563,7 +2563,8 @@ waits for Swagnik's review.
   beltline (`collision`; the Atlas's side traces fell through a crack between two hulls),
   and faces without area are deleted before export, not collapsed (`drop_degenerate`;
   collapsing merged corners across UV seams, and Unreal dropped the Hauler glass's 64 of
-  1,004 such faces); the Atlas and Hauler rebuilt and released again.
+  1,004 such faces, then the Vanta-R's 64 of 3,100); the Atlas, Hauler and Vanta-R rebuilt
+  and released again.
 - The other phases (improvements, AG8's parked vehicles and
   stage 4's fleet drawing on them) are listed in the scope with their plan.
 

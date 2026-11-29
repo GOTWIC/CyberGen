@@ -3478,7 +3478,8 @@ Results: [`docs/progress/AG18/delta_at3/`](progress/AG18/delta_at3/README.md).
   (or with an edge under 1 micrometer) before export. A first try collapsed their short
   edges instead, which merged corners across UV seams and stretched slivers over the atlas
   (the Atlas's UV overlap 0.0228, over the 0.005 limit); deleting moves no other face's UVs.
-  Both packs rebuilt, every check passing, and released again in `vehicle-packs-2026-11-27`.
+  Both packs rebuilt, every check passing, and released again in `vehicle-packs-2026-11-27`;
+  Delta's next check then found the Vanta-R's glass the same (64 of 3,100 dropped), rebuilt too.
 
 ## Order
 

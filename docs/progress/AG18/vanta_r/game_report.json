@@ -5,18 +5,18 @@
  "triangles": {
   "original": 337480,
   "lods": [
-   176414,
-   69989,
-   20044,
-   4816
+   176145,
+   69856,
+   19921,
+   5002
   ],
   "lod0_parts": {
-   "body": 127294,
-   "glass": 3100,
-   "wheel_fl": 11684,
-   "wheel_fr": 11684,
-   "wheel_rl": 10918,
-   "wheel_rr": 10918,
+   "body": 127209,
+   "glass": 3036,
+   "wheel_fl": 11654,
+   "wheel_fr": 11654,
+   "wheel_rl": 10888,
+   "wheel_rr": 10888,
    "brake_fl": 204,
    "brake_fr": 204,
    "brake_rl": 204,
@@ -30,7 +30,7 @@
  "size_class": {
   "name": "standard",
   "exterior_m2": 36.05,
-  "rule": "large when the body's exterior is 55 m2 or more",
+  "rule": "large when the body's exterior is 50 m2 or more",
   "lod_budgets": [
    150000,
    60000,
@@ -53,18 +53,18 @@
   "body": 4096,
   "wheels": 2048
  },
- "pack_bytes": 40541917,
- "seconds": 1774.4,
+ "pack_bytes": 40698708,
+ "seconds": 1679.2,
  "stage_seconds": {
-  "build": 2.6,
-  "render_original": 214.2,
-  "parts": 77.4,
+  "build": 2.5,
+  "render_original": 80.6,
+  "parts": 78.4,
   "nodes": 0.0,
-  "uv": 368.7,
-  "bake": 487.8,
-  "lods_export": 96.5,
-  "textures": 17.625434637069702,
-  "proof": 508.2029175758362
+  "uv": 367.1,
+  "bake": 740.5,
+  "lods_export": 116.4,
+  "textures": 18.05446219444275,
+  "proof": 274.30578780174255
  },
  "baked_down": {
   "card_src": {
@@ -148,7 +148,7 @@
   "script": "vehicles/cars/vanta_r.py",
   "script_sha256": "ef4ba32a16e976d900be403379512f7246e446c77fa50915bc09b0bdca5c5725",
   "carkit_sha256": "4a1b9a9a1c4472c37227e0b9171ff94263a6d3d320dd4d13ad55783936af1832",
-  "game_sha256": "8640355211eff1ad8e8800b9a8116a3a72550090cdf34c828e5604422b183fc4",
+  "game_sha256": "3674b0313c45cd3ea9b055cce1ad09a51a159b93c7b2d7cf5051c88bd833977a",
   "original_triangles": 337480,
   "original_objects": 162
  },
@@ -169,11 +169,11 @@
    "detail": [
     {
      "lod": 0,
-     "triangles": 176414,
+     "triangles": 176145,
      "budget": 200000,
      "ok": true,
      "exterior": {
-      "triangles": 143700,
+      "triangles": 143431,
       "budget": 150000,
       "ok": true
      },
@@ -185,11 +185,11 @@
     },
     {
      "lod": 1,
-     "triangles": 69989,
+     "triangles": 69856,
      "budget": 70000,
      "ok": true,
      "exterior": {
-      "triangles": 59990,
+      "triangles": 59857,
       "budget": 60000,
       "ok": true
      },
@@ -201,11 +201,11 @@
     },
     {
      "lod": 2,
-     "triangles": 20044,
+     "triangles": 19921,
      "budget": 20000,
      "ok": true,
      "exterior": {
-      "triangles": 19521,
+      "triangles": 19398,
       "budget": 20000
      },
      "cabin": {
@@ -215,15 +215,15 @@
     },
     {
      "lod": 3,
-     "triangles": 4816,
+     "triangles": 5002,
      "budget": 5000,
      "ok": true,
      "exterior": {
-      "triangles": 4570,
+      "triangles": 4840,
       "budget": 5000
      },
      "cabin": {
-      "triangles": 246,
+      "triangles": 162,
       "budget": 0
      }
     }
@@ -391,9 +391,9 @@
     {
      "lod": 3,
      "deviation_m": [
-      0.0005,
-      0.009,
-      0.0
+      0.0009,
+      0.0035,
+      0.0037
      ],
      "tolerance_m": [
       0.0703,
@@ -435,10 +435,10 @@
      "ok": true
     },
     {
-     "normal_p95_deg": 21.97,
-     "bent_share": 0.0409,
-     "texture_share": 0.0084,
-     "miss_share": 0.0278,
+     "normal_p95_deg": 21.33,
+     "bent_share": 0.042,
+     "texture_share": 0.0109,
+     "miss_share": 0.0451,
      "lod": 3,
      "limits": {
       "p95": 40.0,
@@ -455,13 +455,13 @@
    "detail": {
     "hulls": 7,
     "vertices": [
-     294,
-     272,
-     144,
-     152,
-     112,
-     230,
-     346
+     244,
+     164,
+     100,
+     88,
+     92,
+     188,
+     312
     ]
    }
   }
